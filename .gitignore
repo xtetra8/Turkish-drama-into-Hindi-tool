@@ -1,0 +1,33 @@
+# Copyrighted / show-derived content - never commit these
+*.srt
+*.mp4
+*.mkv
+*.avi
+scene_audio/
+scene_audio_test/
+scene_audio_test_1worker/
+scenes.json
+scenes_test.json
+final_dubbed_audio.wav
+
+# Personal voice recording
+reference_voice.wav
+*.wav
+
+# Episode/test working directories
+episode5/
+episode5.*
+test_episode/
+test_check/
+
+# Installer files - not part of the project
+*.exe
+
+# Python environment
+venv_tts/
+venv/
+__pycache__/
+*.pyc
+
+# Model caches
+.cache/

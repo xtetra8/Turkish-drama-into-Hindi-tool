@@ -1,0 +1,9 @@
+TTS==0.22.0
+torch==2.5.1
+torchaudio==2.5.1
+transformers==4.42.2
+sentencepiece
+sacremoses
+pydub
+requests
+yt-dlp
